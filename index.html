@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike Store | Zapatillas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header" id="inicio">
+        <a class="logo" href="#inicio" aria-label="Inicio Nike Store">NIKE<span>.</span></a>
+        <nav class="nav" id="nav">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <button class="cart-button" id="cartButton" aria-label="Carrito">🛒 <span id="cartCount">0</span></button>
+        <button class="menu-button" id="menuButton" aria-label="Abrir menú">☰</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">NUEVA TEMPORADA</p>
+                <h1>JUST<br>DO IT.</h1>
+                <p class="hero-text">Encontrá tu estilo. Elegí tu próximo par.</p>
+                <a class="button button-red" href="#productos">Ver productos <span>→</span></a>
+            </div>
+            <div class="hero-image" aria-label="Zapatillas deportivas"></div>
+        </section>
+
+
+        <section class="products-section" id="productos">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PARA CADA DÍA</p>
+                    <h2>Productos destacados</h2>
+                </div>
+                <p class="section-note">Estilo y comodidad en cada paso.</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85" alt="Zapatilla deportiva roja">
+                    <div class="product-info"><h3>Nike Air Force 1</h3><p class="price">$120.000</p><button class="add-button" data-product="Nike Air Force 1">Agregar al carrito</button></div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1552342694-0e5e7c8b7b5a?auto=format&fit=crop&w=700&q=85" alt="Zapatilla urbana negra">
+                    <div class="product-info"><h3>Nike Dunk Low</h3><p class="price">$130.000</p><button class="add-button" data-product="Nike Dunk Low">Agregar al carrito</button></div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=700&q=85" alt="Zapatillas deportivas blancas">
+                    <div class="product-info"><h3>Air Jordan 1</h3><p class="price">$150.000</p><button class="add-button" data-product="Air Jordan 1">Agregar al carrito</button></div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1460353581641-37baddab4f3?auto=format&fit=crop&w=700&q=85" alt="Zapatilla deportiva para correr">
+                    <div class="product-info"><h3>Nike Air Max</h3><p class="price">$140.000</p><button class="add-button" data-product="Nike Air Max">Agregar al carrito</button></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <div class="benefit"><span>🚚</span><div><h3>Envíos a todo el país</h3><p>Recibí tu compra donde estés.</p></div></div>
+            <div class="benefit"><span>🔒</span><div><h3>Compra segura</h3><p>Atención y confianza.</p></div></div>
+            <div class="benefit"><span>💬</span><div><h3>Atención personalizada</h3><p>Te ayudamos a elegir.</p></div></div>
+        </section>
+
+        <section class="about" id="nosotros">
+            <div class="about-copy"><p class="eyebrow">QUIÉNES SOMOS</p><h2>Movete con tu propio estilo.</h2><p>Somos una tienda dedicada a las zapatillas deportivas y urbanas. Buscamos ofrecer modelos para acompañarte en tus actividades y en tu día a día.</p><a class="button button-light" href="#contacto">Conocé más</a></div>
+            <div class="about-photo"></div>
+        </section>
+    </main>
+
+    <footer class="footer" id="contacto">
+        <div class="footer-logo">NIKE<span>.</span></div>
+        <div><h3>Links útiles</h3><a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#nosotros">Nosotros</a></div>
+        <div><h3>Contacto</h3><p>📧 tienda.nike@email.com</p><p>📍 Buenos Aires, Argentina</p><p>📱 11 1234-5678</p></div>
+        <div class="footer-bottom">© 2026 Nike Store — Sitio demostrativo escolar.</div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+/* =========================
+   1. ESTILOS GENERALES
+   ========================= */
+:root {
+    --black: #080808;
+    --dark: #171717;
+    --gray: #242424;
+    --white: #f7f7f7;
+    --red: #e50914;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background: var(--black);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; cursor: pointer; }
+
+/* =========================
+   2. ENCABEZADO Y NAVEGACIÓN
+   ========================= */
+.header {
+    min-height: 76px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: #000;
+    border-bottom: 1px solid #333;
+}
+.logo, .footer-logo { font-size: 2rem; font-weight: 900; font-style: italic; letter-spacing: -2px; }
+.logo span, .footer-logo span { color: var(--red); }
+.nav { display: flex; align-items: center; gap: 32px; }
+.nav a { font-weight: bold; font-size: .95rem; transition: color .2s; }
+.nav a:hover { color: var(--red); }
+.cart-button, .menu-button { color: white; border: 0; background: transparent; font-size: 1.2rem; }
+.cart-button span { color: var(--red); font-weight: bold; }
+.menu-button { display: none; }
+
+/* =========================
+   3. PORTADA PRINCIPAL
+   ========================= */
+.hero {
+    min-height: 460px;
+    padding: 55px 7%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(90deg, #050505 0%, #151515 55%, #080808 100%);
+}
+.hero-content { position: relative; z-index: 2; max-width: 500px; }
+.eyebrow { color: var(--red); font-weight: bold; letter-spacing: 3px; font-size: .8rem; }
+.hero h1 { font-size: clamp(4rem, 9vw, 7rem); line-height: .82; margin: 15px 0; font-style: italic; }
+.hero-text { font-size: 1.25rem; margin: 25px 0; color: #ddd; }
+.hero-image {
+    position: absolute;
+    inset: 0 0 0 38%;
+    background-image: linear-gradient(90deg, #080808 0%, transparent 35%), url('../img/banner-referencia.png');
+    background-size: cover;
+    background-position: center 35%;
+    opacity: .65;
+}
+.button { display: inline-flex; padding: 13px 22px; border-radius: 28px; font-weight: bold; align-items: center; gap: 18px; }
+.button-red { background: var(--red); color: white; }
+.button-red:hover { background: #b90009; }
+.button-light { background: white; color: black; margin-top: 10px; }
+
+/* =========================
+   4. PRODUCTOS
+   ========================= */
+.products-section { padding: 55px 5%; background: #f1f1f1; color: #111; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; margin-bottom: 25px; }
+.section-heading .eyebrow { margin: 0 0 7px; }
+.section-heading h2 { font-size: 2rem; margin: 0; }
+.section-note { color: #555; }
+.product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.product-card { background: white; border-radius: 13px; overflow: hidden; box-shadow: 0 4px 16px #00000012; }
+.product-card img { width: 100%; height: 230px; display: block; object-fit: cover; background: #e9e9e9; }
+.product-info { padding: 18px; }
+.product-info h3 { margin: 0 0 9px; font-size: 1.05rem; }
+.price { color: var(--red); font-weight: 800; font-size: 1.2rem; margin: 0 0 15px; }
+.add-button { background: #111; color: white; border: 0; border-radius: 25px; padding: 11px 15px; width: 100%; font-weight: bold; }
+.add-button:hover { background: var(--red); }
+
+/* =========================
+   5. BENEFICIOS Y NOSOTROS
+   ========================= */
+.benefits { padding: 28px 5%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; background: #111; }
+.benefit { display: flex; align-items: center; gap: 15px; background: #202020; border-radius: 10px; padding: 18px; }
+.benefit span { font-size: 2rem; }
+.benefit h3 { margin: 0 0 5px; font-size: 1rem; }
+.benefit p { margin: 0; color: #bbb; font-size: .9rem; }
+.about { display: grid; grid-template-columns: 1fr 1fr; min-height: 340px; background: #111; }
+.about-copy { padding: 55px 8%; }
+.about-copy h2 { font-size: 2.5rem; margin: 10px 0 18px; }
+.about-copy p:not(.eyebrow) { line-height: 1.7; color: #ccc; }
+.about-photo { background: url('../img/banner-referencia.png') center/cover no-repeat; min-height: 300px; }
+
+/* =========================
+   6. PIE DE PÁGINA
+   ========================= */
+.footer { padding: 38px 5% 20px; display: grid; grid-template-columns: 1fr 1fr 1.5fr; gap: 30px; border-top: 1px solid #333; background: #050505; }
+.footer h3 { margin-top: 0; }
+.footer a { display: block; color: #bbb; margin: 9px 0; }
+.footer a:hover { color: white; }
+.footer p { color: #bbb; }
+.footer-bottom { grid-column: 1 / -1; text-align: center; border-top: 1px solid #333; padding-top: 18px; color: #888; font-size: .85rem; }
+
+/* =========================
+   7. ADAPTACIÓN A CELULARES
+   ========================= */
+@media (max-width: 900px) {
+    .product-grid { grid-template-columns: repeat(2, 1fr); }
+    .benefits { grid-template-columns: 1fr; }
+    .hero-image { inset-left: 20%; opacity: .35; }
+}
+@media (max-width: 650px) {
+    .header { min-height: 65px; }
+    .menu-button { display: block; }
+    .nav { display: none; position: absolute; top: 65px; left: 0; right: 0; padding: 20px; background: #111; flex-direction: column; z-index: 5; }
+    .nav.open { display: flex; }
+    .hero { min-height: 390px; padding: 40px 7%; }
+    .hero h1 { font-size: 4.5rem; }
+    .hero-image { inset: 0; opacity: .23; }
+    .section-heading { align-items: start; flex-direction: column; gap: 10px; }
+    .product-grid { grid-template-columns: 1fr; }
+    .product-card img { height: 250px; }
+    .about { grid-template-columns: 1fr; }
+    .about-photo { min-height: 210px; }
+    .footer { grid-template-columns: 1fr; }
+    .footer-bottom { grid-column: 1; }
+}
